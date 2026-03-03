@@ -17,5 +17,5 @@ Python | Flutter | Firebase | Windows Systems | Networking
 - Firebase-based Admin Dashboard
 
 ## 📫 Connect With Me
-LinkedIn: https://www.linkedin.com/in/warmsiteson/
+LinkedIn: https://www.linkedin.com/in/molsonlaorden/
 Facebook: https://facebook.com/mlsnindustries
