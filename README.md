@@ -1,16 +1,21 @@
-## Hi there 👋
+# Molson Laorden
 
-<!--
-**CoderUnknown-kun/CoderUnknown-kun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT Support Technician & System Developer based in the Philippines 🇵🇭
 
-Here are some ideas to get you started:
+## 🚀 Current Focus
+- Remote Monitoring Systems
+- Automation Solutions
+- IT Infrastructure Optimization
+- Custom Software Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Tech Stack
+Python | Flutter | Firebase | Windows Systems | Networking
+
+## 📡 Projects
+- Pisonet Remote Operations Platform
+- Agent Auto-Updater System
+- Firebase-based Admin Dashboard
+
+## 📫 Connect With Me
+LinkedIn: https://www.linkedin.com/in/warmsiteson/
+Facebook: https://facebook.com/mlsnindustries
