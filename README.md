@@ -1,8 +1,8 @@
 # Molson Laorden
 
-Backend & Systems Developer specializing in automation and remote infrastructure tools. based in the Philippines 🇵🇭
+Backend & Systems Developer focused on automation, monitoring systems, and remote infrastructure tools.
 
-I build automation tools and remote management systems that help businesses monitor and control computers remotely.
+Based in the Philippines.
 
 ---
 
@@ -10,7 +10,9 @@ I build automation tools and remote management systems that help businesses moni
 
 ### Remote Device Fleet Management Platform
 
-A distributed device management system designed to monitor and control remote computers at scale.
+A distributed device management platform for real-time monitoring, remote command execution, screen streaming, and automated updates across remote computer fleets.
+
+Designed and implemented as a multi-component system consisting of distributed agents, a web dashboard, and a mobile monitoring application.
 
 Components:
 
@@ -23,9 +25,19 @@ Features include:
 
 - Real-time device monitoring
 - Remote command execution
-- Live screen streaming (WebRTC / MJPEG)
+- Live screen streaming using WebRTC with MJPEG fallback
 - Automatic agent update system
 - Real-time cloud synchronization
+
+## Architecture
+
+Remote Agent (Python)
+↓
+Cloud Backend (Firebase)
+↓
+Admin Dashboard (Web)
+↓
+Mobile Control App (Flutter)
 
 ---
 
@@ -33,10 +45,12 @@ Features include:
 
 Python  
 Flutter  
-Firebase / Firestore  
 JavaScript  
+
+Firebase / Firestore (Realtime backend)
+
 Windows Systems  
-Networking  
+Networking
 
 ---
 
