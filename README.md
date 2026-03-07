@@ -1,6 +1,6 @@
 # Molson Laorden
 
-IT Systems Developer & Technical Support Specialist based in the Philippines 🇵🇭
+Backend & Systems Developer specializing in automation and remote infrastructure tools. based in the Philippines 🇵🇭
 
 I build automation tools and remote management systems that help businesses monitor and control computers remotely.
 
@@ -8,24 +8,24 @@ I build automation tools and remote management systems that help businesses moni
 
 ## 🚀 Featured Project
 
-### Pisonet Remote Management Platform
+### Remote Device Fleet Management Platform
 
-A complete system for managing pisonet computers remotely.
+A distributed device management system designed to monitor and control remote computers at scale.
 
 Components:
 
-- **pisonet-remote-agent** – Python agent running on each PC
-- **pisonet-admin-dashboard** – Web dashboard for monitoring and remote control
-- **pisonet-mobile-app** – Flutter mobile application
-- **pisonet-updates** – Agent update distribution system
+- **node-remote-agent** – Python agent running on each device
+- **remote-admin-dashboard** – Web dashboard for monitoring and control
+- **remote-control-mobile** – Flutter mobile management application
+- **remote-agent-updater** – Agent update distribution system
 
 Features include:
 
-- Real-time PC monitoring
+- Real-time device monitoring
 - Remote command execution
-- Live screen streaming
-- Automatic agent updates
-- Firebase real-time synchronization
+- Live screen streaming (WebRTC / MJPEG)
+- Automatic agent update system
+- Real-time cloud synchronization
 
 ---
 
